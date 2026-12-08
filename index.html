@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Granja La Villa Verde</title>
+    <link rel="stylesheet" href="estilos.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+
+
+    <!-- Encabezado y menú de navegación -->
+    <header>
+        <h1>Granja La Villa Verde</h1>
+        <p>Zitácuaro, Michoacán, México</p>
+
+        <nav aria-label="Menú principal">
+            <a href="#inicio">Inicio</a>
+            <a href="#productos">Productos</a>
+            <a href="#galeria">Galería</a>
+            <a href="#multimedia">Multimedia</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main>
+        <section id="inicio">
+            <h2>Del campo a tu mesa, con frescura y confianza</h2>
+            <p>Somos un emprendimiento familiar dedicado a la crianza
+                de aves y a la producción de huevo de libre pastoreo.</p>
+
+            <figure>
+                <img src="media/hero-gallinas.jpg" alt="Gallinas de libre pastoreo en nuestra granja" width="450">
+
+                <figcaption>
+                    Aves de Granja La Villa Verde.
+                </figcaption>
+            </figure>
+
+        </section>
+
+
+        <section id="productos">
+            <h2>Nuestros productos</h2>
+
+            <p>Consulta nuestros productos y precios de referencia.</p>
+
+            <table>
+                <caption>Catálogo de productos de la granja</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Producto</th>
+                        <th scope="col">Presentación</th>
+                        <th scope="col">Precio</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Huevo de libre pastoreo</td>
+                        <td>Por pieza</td>
+                        <td>$5.00</td>
+                    </tr>
+
+                    <tr>
+                        <td>Gallos de granja</td>
+                        <td>Por ejemplar</td>
+                        <td>$250.00</td>
+                    </tr>
+
+                    <tr>
+                        <td>Pollitos en crecimiento</td>
+                        <td>Por pieza</td>
+                        <td>Consultar</td>
+                    </tr>
+
+                    <tr>
+                        <td>Gallinas ponedoras</td>
+                        <td>Por ejemplar</td>
+                        <td>Consultar</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p>Precios sujetos a disponibilidad.</p>
+        </section>
+
+
+
+        <section id="galeria">
+            <h2>Galería de imágenes</h2>
+
+            <p>Conoce nuestras aves, instalaciones y actividades
+                cotidianas en Granja La Villa Verde.</p>
+
+            <div class="galeria">
+
+                <figure>
+                    <img src="media/pollitos.jpg" alt="Pollitos en crecimiento" width="300">
+                    <figcaption>Pollitos en crecimiento.</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="media/aves-comiendo.webp" alt="Aves alimentándose al aire libre" width="300">
+                    <figcaption>Alimentación de nuestras aves.</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="media/criadero-pollitos.jpg" alt="Instalaciones para la crianza de pollitos" width="300">
+                    <figcaption>Área de crianza de pollitos.</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="media/nidos-interior.webp" alt="Nidos ubicados dentro del gallinero" width="300">
+                    <figcaption>Nidos interiores.</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="media/nidos-almacen.jpg" alt="Área de nidos y almacenamiento" width="300">
+                    <figcaption>Área de organización y almacenamiento.</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="media/gallinas-blancas.jpg" alt="Gallinas blancas de nuestra granja" width="300">
+                    <figcaption>Gallinas blancas.</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="media/area-descanso.jpg" alt="Área de descanso de las aves" width="300">
+                    <figcaption>Área de descanso de las aves.</figcaption>
+                </figure>
+
+            </div>
+        </section>
+
+        <!-- Sección multimedia -->
+        <section id="multimedia">
+            <h2>Conoce nuestra granja</h2>
+
+            <p>Te invitamos a conocer el trabajo que realizamos
+                diariamente en nuestro emprendimiento familiar.</p>
+
+            <h3>Somos Granja La Villa Verde</h3>
+
+            <video controls width="500" poster="media/portada-video.jpg" preload="metadata">
+
+                <source src="media/somos-la-villa-verde.mp4" type="video/mp4">
+
+                Tu navegador no admite la reproducción de video.
+            </video>
+
+            <p>Video elaborado con grabaciones propias de la granja.</p>
+
+            <h3>Escucha nuestra presentación</h3>
+
+            <audio controls preload="metadata">
+
+                <source src="media/audio-presentacion.mp3" type="audio/mpeg">
+
+                Tu navegador no admite la reproducción de audio.
+            </audio>
+
+        </section>
+
+
+
+        <section id="contacto">
+            <h2>Formulario de contacto</h2>
+
+            <p>Envíanos tus dudas o solicitudes de información.</p>
+            <p>Formulario de demostración académica.</p>
+
+            <form id="formulario">
+
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
+
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" name="correo" placeholder="nombre@ejemplo.com" required>
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje" required></textarea>
+
+                <button type="submit">Enviar mensaje de prueba</button>
+
+                <p id="resultado" role="status"></p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+
+
+    <!-- Pie de página y redes sociales -->
+    <footer>
+
+        <p>&copy; 2026 Granja La Villa Verde.</p>
+
+        <p>Zitácuaro, Michoacán, México.</p>
+
+        <p>Emprendimiento familiar y producción local.</p>
+
+        <h3>Síguenos en nuestras redes sociales</h3>
+
+
+        <div class="redes-sociales">
+
+            <a href="https://www.facebook.com/profile.php?id=61581189810360" target="_blank" rel="noopener noreferrer">
+                Facebook
+            </a>
+
+            <a href="https://www.instagram.com/lavillaverde13/" target="_blank" rel="noopener noreferrer">
+                Instagram
+            </a>
+
+        </div>
+
+
+        <p>Proyecto académico de Construcción de Interfaces Web.</p>
+
+        <p>Fecha y hora local: <time id="reloj"></time></p>
+
+    </footer>
+
+
+
+
+</body>
+
+</html>

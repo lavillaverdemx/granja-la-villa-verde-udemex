@@ -1,0 +1,258 @@
+/* Estilos generales */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5ec;
+    color: #25342a;
+    line-height: 1.6;
+}
+
+/* Encabezado y pie de página */
+
+header,
+footer {
+    background-color: #24523d;
+    color: white;
+    padding: 25px;
+}
+
+/* Menú de navegación */
+
+nav a {
+    color: white;
+    margin-right: 15px;
+}
+
+/* Separación de redes sociales */
+
+.redes-sociales {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.redes-sociales a {
+    background-color: white;
+    color: #24523d;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Modelo de caja */
+
+* {
+    box-sizing: border-box;
+}
+
+/* Distribución del contenido principal */
+
+main {
+    max-width: 1120px;
+    margin: auto;
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border: 1px solid #dce3d7;
+    border-radius: 12px;
+}
+
+h2 {
+    color: #24523d;
+}
+
+figure {
+    margin: 15px 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+figcaption {
+    font-size: 14px;
+    color: #586258;
+}
+
+/* Tabla de productos */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+caption {
+    font-weight: bold;
+    padding: 10px;
+    text-align: left;
+}
+
+th,
+td {
+    padding: 12px;
+    border: 1px solid #dce3d7;
+    text-align: left;
+}
+
+th {
+    background-color: #24523d;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f0f4ed;
+}
+
+tbody tr:hover {
+    background-color: #e1ebdb;
+}
+
+/* Galería de fotografías */
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.galeria figure {
+    margin: 0;
+}
+
+.galeria img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+/* Formulario de contacto */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #aab5ac;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+button {
+    background-color: #24523d;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+button:hover {
+    background-color: #173c2a;
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid #526c40;
+}
+
+video,
+audio {
+    max-width: 100%;
+}
+
+/* Diseño responsivo para tabletas */
+
+@media (max-width: 900px) {
+
+    .galeria {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    main {
+        padding: 15px;
+    }
+}
+
+/* Diseño responsivo para celulares */
+
+@media (max-width: 600px) {
+
+    header,
+    footer {
+        padding: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    nav a {
+        margin-right: 0;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    th,
+    td {
+        padding: 6px;
+        font-size: 13px;
+        overflow-wrap: anywhere;
+    }
+
+    video,
+    audio {
+        width: 100%;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+
+/* Mensaje de confirmación del formulario */
+
+#resultado {
+    color: #24523d;
+    font-weight: bold;
+    margin-top: 15px;
+}
